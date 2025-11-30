@@ -1,0 +1,23 @@
+.dashboard-container {
+  padding: 20px;
+}
+
+.dashboard-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.dashboard-card {
+  background: white;
+  width: 240px;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.value {
+  font-size: 26px;
+  font-weight: bold;
+}
